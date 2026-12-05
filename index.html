@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbe3dd">
+  <meta name="description" content="Arunathesh's portfolio: AI projects, software, and experiments.">
+  <title>Arunathesh — AI &amp; Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="blob" data-d="0.7" style="width:35vw;height:35vw;top:15vh;left:-12vw" aria-hidden="true"></div>
+  <div class="blob" data-d="0.4" style="width:30vw;height:30vw;top:105vh;right:-10vw" aria-hidden="true"></div>
+
+  <nav class="nav" aria-label="Main navigation">
+    <a class="logo" href="#hero" aria-label="Arunathesh, home">A<span aria-hidden="true">✳</span></a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="menubtn" id="menubtn" type="button" aria-expanded="false" aria-controls="menu">
+      <span>MENU</span>
+    </button>
+  </nav>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <div class="mlinks">
+      <a href="https://github.com/ARUNATHESHDR" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </div>
+
+  <main>
+    <section id="hero" aria-labelledby="name">
+      <div class="titleblock">
+        <h1 id="name" aria-label="ARUNATHESH"></h1>
+        <div class="ghost" aria-hidden="true">AI &amp; SOFTWARE</div>
+      </div>
+      <div class="herobase">
+        <a class="glass" href="#projects">
+          <small>BUILDING WITH CODE</small>
+          <span>Ideas into useful things.</span>
+          <i aria-hidden="true">↗</i>
+        </a>
+        <a class="pill" href="#projects">Explore my work</a>
+        <div class="stack">AI<br>×<br>CODE</div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Curiosity<br><span class="grad">in motion.</span></h2>
+      <div class="aboutgrid">
+        <article class="panel">
+          <h3>About me</h3>
+          <p>I build software and AI projects that turn complex ideas into practical tools. My work spans machine learning, computer vision, developer tools, and learning experiences.</p>
+        </article>
+        <article class="panel">
+          <h3>What I work with</h3>
+          <dl class="skills">
+            <dt>AI &amp; machine learning</dt>
+            <dd class="tags"><span>PyTorch</span><span>YOLO</span><span>Sentence-BERT</span><span>LLMs</span></dd>
+            <dt>Engineering</dt>
+            <dd class="tags"><span>Python</span><span>FastAPI</span><span>Next.js</span><span>Docker</span></dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected<br><span class="grad">projects.</span></h2>
+      <div class="projects" id="plist" aria-live="polite"></div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s make<br><span class="grad">something.</span></h2>
+      <p>Explore the code and get in touch through GitHub.</p>
+      <div class="btns">
+        <a class="btn main" href="https://github.com/ARUNATHESHDR" target="_blank" rel="noopener noreferrer">Visit my GitHub ↗</a>
+      </div>
+      <div id="pad" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <div id="bot" aria-hidden="true">
+    <svg viewBox="0 0 160 145" role="presentation">
+      <path class="swoosh" d="M12 116c-7 8-8 15-6 21 9-5 15-10 18-17" fill="#e5533d"/>
+      <path class="flame" d="M34 110c-10 12-10 21-4 28 8-6 13-13 13-22" fill="#ffb02e"/>
+      <path d="M45 95h78l12 32H38z" fill="#34272a"/>
+      <path d="M50 52c0-20 13-34 34-34s34 14 34 34v39c0 12-10 21-22 21H72c-12 0-22-9-22-21z" fill="#f3eee9" stroke="#34272a" stroke-width="5"/>
+      <path d="M57 53c0-15 10-25 27-25s27 10 27 25v25H57z" fill="#12c8ff" stroke="#34272a" stroke-width="4"/>
+      <ellipse class="eye" cx="73" cy="61" rx="4" ry="7" fill="#183746"/>
+      <ellipse class="eye" cx="94" cy="61" rx="4" ry="7" fill="#183746"/>
+      <path d="M76 74q8 6 16 0" fill="none" stroke="#183746" stroke-width="3" stroke-linecap="round"/>
+      <path d="M42 67H29m97 0h13" stroke="#34272a" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="26" cy="67" r="5" fill="#e5533d"/>
+      <circle cx="142" cy="67" r="5" fill="#e5533d"/>
+      <path d="M62 112v17m48-17v17" stroke="#34272a" stroke-width="7" stroke-linecap="round"/>
+      <path class="arm" d="M124 92q17 7 19 24" fill="none" stroke="#34272a" stroke-width="7" stroke-linecap="round"/>
+      <path class="prop" d="M69 15h31" stroke="#34272a" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+  </div>
+</body>
+</html>
