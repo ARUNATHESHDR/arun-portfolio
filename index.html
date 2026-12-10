@@ -3,23 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fffaf2">
+  <meta name="theme-color" content="#090909">
   <meta name="description" content="Arunathesh D R — software engineer focused on backend systems, applied AI/ML, computer vision, and full-stack engineering.">
   <title>Arunathesh D R — Software Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script defer src="script.js"></script>
 </head>
 <body>
-  <div class="blob" data-d="0.7" style="width:35vw;height:35vw;top:15vh;left:-12vw" aria-hidden="true"></div>
-  <div class="blob" data-d="0.4" style="width:30vw;height:30vw;top:105vh;right:-10vw" aria-hidden="true"></div>
-
   <nav class="nav" aria-label="Main navigation">
-    <a class="logo" href="#hero" aria-label="Arunathesh D R, home">A<span aria-hidden="true">✳</span></a>
+    <a class="logo" href="#hero" aria-label="Arunathesh D R, home">AR.</a>
     <div class="links">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
@@ -27,9 +19,15 @@
       <a href="#achievements">Achievements</a>
       <a href="#contact">Contact</a>
     </div>
-    <button class="menubtn" id="menubtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
-      <span>MENU</span>
-    </button>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+        <span aria-hidden="true">◐</span>
+        <span id="theme-label">Theme</span>
+      </button>
+      <button class="menubtn" id="menubtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span>Menu</span>
+      </button>
+    </div>
   </nav>
 
   <div class="menu" id="menu" aria-hidden="true">
@@ -48,18 +46,17 @@
     <section id="hero" aria-labelledby="name">
       <div class="titleblock">
         <h1 id="name" aria-label="Arunathesh D R"></h1>
-        <div class="ghost">EMERGING DEVELOPER</div>
+        <p class="hero-caption">Software engineer building thoughtful tools for people.</p>
       </div>
       <div class="herobase">
         <a class="glass" href="#about">
-          <small>SOFTWARE ENGINEER · BENGALURU, INDIA</small>
-          <span>Backend systems &amp; applied AI/ML.</span>
+          <small>BASED IN BENGALURU, INDIA</small>
+          <span>Backend systems &amp; applied AI.</span>
           <i aria-hidden="true">↗</i>
         </a>
-        <a class="pill" href="#projects">Explore my work</a>
-        <div class="stack">BACKEND<br>×<br>AI / ML</div>
+        <a class="pill" href="#projects">Explore work <span aria-hidden="true">↓</span></a>
       </div>
-      <p class="hero-role">SOFTWARE ENGINEER <span>—</span> BACKEND <span>—</span> AI / ML</p>
+      <p class="hero-role">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></p>
     </section>
 
     <section id="about" aria-labelledby="about-title">
