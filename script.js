@@ -69,6 +69,20 @@ projects.forEach(function (project) {
 
 var menuButton = document.getElementById("menubtn");
 var menuPanel = document.getElementById("menu");
+var themeButton = document.getElementById("theme-toggle");
+var themeLabel = document.getElementById("theme-label");
+var themeIcon = document.getElementById("theme-icon");
+var themeColor = document.getElementById("theme-color");
+
+function setTheme(theme) {
+  var isLight = theme === "light";
+  document.documentElement.dataset.theme = isLight ? "light" : "dark";
+  themeButton.setAttribute("aria-pressed", String(isLight));
+  themeButton.setAttribute("aria-label", "Switch to " + (isLight ? "dark" : "light") + " mode");
+  themeLabel.textContent = isLight ? "Dark" : "Light";
+  themeIcon.textContent = isLight ? "◐" : "☼";
+  themeColor.setAttribute("content", isLight ? "#f7f7f5" : "#090909");
+}
 
 function setMenuOpen(open) {
   menuPanel.classList.toggle("open", open);
@@ -100,6 +114,10 @@ function animateStat(element) {
 
 menuButton.addEventListener("click", function () {
   setMenuOpen(!menuPanel.classList.contains("open"));
+});
+
+themeButton.addEventListener("click", function () {
+  setTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light");
 });
 
 menuPanel.querySelectorAll("a").forEach(function (link) {
@@ -185,4 +203,28 @@ if (!reduceMotion) {
   placeRobot();
 } else {
   bot.hidden = true;
+}
+
+var pointerFrame = 0;
+var pointerX = 0;
+var pointerY = 0;
+
+if (matchMedia("(pointer: fine)").matches && !reduceMotion) {
+  addEventListener("pointermove", function (event) {
+    if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
+    pointerX = event.clientX;
+    pointerY = event.clientY;
+    document.body.classList.add("has-pointer-glow");
+    if (pointerFrame) return;
+
+    pointerFrame = requestAnimationFrame(function () {
+      pointerFrame = 0;
+      document.documentElement.style.setProperty("--pointer-x", pointerX + "px");
+      document.documentElement.style.setProperty("--pointer-y", pointerY + "px");
+    });
+  }, { passive: true });
+
+  document.documentElement.addEventListener("pointerleave", function () {
+    document.body.classList.remove("has-pointer-glow");
+  });
 }
